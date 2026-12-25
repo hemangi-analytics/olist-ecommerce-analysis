@@ -131,12 +131,6 @@ The dataset contains information about orders, customers, order items, payments,
 
 Dataset source: [Olist Brazilian E-Commerce Dataset on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-## Project Files
-
-- Power BI report (`.pbix`)
-- SQL analysis queries (`.sql`)
-- Dashboard screenshots
-
 ## Limitations
 
 - The dataset contains historical e-commerce data from 2016–2018.
